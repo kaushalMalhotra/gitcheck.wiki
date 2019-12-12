@@ -110,7 +110,7 @@ db.students.deleteMany({gpa: {$gte: 3.5}})
 `
 
 ***
-##Bulk Actions for mongodb
+## Bulk Actions for mongodb
 `
 db.students.bulkWrite(
       [
@@ -150,7 +150,7 @@ db.students.bulkWrite(
    );
 `
 ***
-##Text Indexing
+## Text Indexing
 `
 
 db.stores.insertMany(
@@ -175,7 +175,7 @@ db.stores.find(
 ).sort( { score: { $meta: "textScore" } } )
 `
 ***
-##Aggregation
+## Aggregation
 `
 
 db.purchase_orders.insertMany(
